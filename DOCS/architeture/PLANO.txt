@@ -1,0 +1,52 @@
+https://chatgpt.com/c/6961497c-2c10-8328-a9c5-615f7d434bd4
+
+┌───────────────────────────────┐
+│        MASTER PANEL           │  ← O que estamos construindo agora
+│  (Super Admin / Owner)        │
+└───────────────┬───────────────┘
+                │
+     ┌──────────┴──────────┐
+     │       TENANTS        │  ← Ainda NÃO existem
+     │  (Clientes / Empresas)
+     └──────────┬──────────┘
+                │
+     ┌──────────┴──────────┐
+     │  APLICAÇÕES FUTURAS  │
+     │  (CRM, ERP, etc.)    │
+     └─────────────────────┘
+
+
+
+
+ESTRUTURA
+
+
+
+saas-tenant-manager/
+│
+├── apps/
+│   ├── master-frontend/        # Painel Master (Sprint 1)
+│   ├── master-backend/         # API Master (conceitual agora)
+│   ├── tenant-frontend/        # Futuro
+│   └── tenant-backend/         # Futuro
+│
+├── packages/
+│   ├── ui/                     # Design System
+│   ├── auth/                   # Lógica compartilhada de auth
+│   ├── config/                 # Configurações globais
+│   └── utils/                  # Utilitários comuns
+│
+├── infra/
+│   ├── database/
+│   ├── docker/
+│   └── ci-cd/
+│
+└── docs/
+    ├── architecture/
+    ├── decisions/
+    └── security/
+
+
+
+
+
